@@ -1,0 +1,42 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+ios/Pods/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+
+# Android
+.gradle/
+/android/app/build/
+/android/build/
+/android/app/gmpAppId.txt
+/android/app/src/main/kotlin/com/example/studymitra/MainActivity.kt
+/android/app/google-services.json
+/android/app/build/
+/android/gradle/
+/android/local.properties
+/android/app/build/gmpAppId.txt
+/android/app/src/main/kotlin/com/example/studymitra/MainActivity.kt
+
+# IDE specific
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
